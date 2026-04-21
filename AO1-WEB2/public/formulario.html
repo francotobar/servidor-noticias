@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publicar noticia – NoticiasBrief</title>
+  <link rel="stylesheet" href="/estilos.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">📰 <span>NoticiasBrief</span></div>
+      <nav>
+        <a href="/">Inicio</a>
+        <a href="/formulario.html" class="btn-publicar">+ Publicar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor">
+
+    <div class="form-wrapper">
+      <h1>Nueva noticia</h1>
+      <p class="subtitulo">Completá los campos y publicá tu noticia al instante.</p>
+
+      <!--
+        action="/nueva" -> la ruta del servidor que va a recibir el POST
+        method="POST"    ->  le dice al navegador que envíe los datos en el cuerpo de la petición (no en la URL, como haría un GET)
+      -->
+      <form action="/nueva" method="POST">
+
+        <div class="campo">
+          <label for="titulo">Título</label>
+          <input
+            type="text"
+            id="titulo"
+            name="titulo"
+            placeholder="Escribí un título claro y llamativo"
+            required
+          >
+        </div>
+
+        <div class="campo">
+          <label for="contenido">Contenido</label>
+          <textarea
+            id="contenido"
+            name="contenido"
+            placeholder="Desarrollá la noticia acá..."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Publicar noticia →</button>
+
+      </form>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Actividad Obligatoria 1 - WEB 2</p>
+  </footer>
+
+</body>
+</html>

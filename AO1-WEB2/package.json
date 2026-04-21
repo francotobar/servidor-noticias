@@ -1,0 +1,21 @@
+{
+  "name": "ao1-noticias",
+  "version": "1.0.0",
+  "description": "Sistema de publicación de noticias breves con Node.js",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js",
+    "dev": "node --watch servidor.js"
+  },
+  "keywords": [
+    "nodejs",
+    "http",
+    "noticias"
+  ],
+  "author": "",
+  "license": "ISC",
+    "type": "module",
+  "dependencies": {
+    "mime": "^3.0.0"
+  }
+}
